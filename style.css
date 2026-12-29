@@ -1,0 +1,180 @@
+/* Colors are from the app's Theme.swift. */
+:root {
+  color-scheme: light dark;
+  --background: #eef3fc;
+  --card: #ffffff;
+  --header: #16224a;
+  --header-second: #a9b6d9;
+  --text: #121a33;
+  --second-text: #56607a;
+  --link: #0f57e0;
+  --line: #e3e9f5;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --background: #0b1020;
+    --card: #161e33;
+    --header: #1b2646;
+    --text: #f1f5ff;
+    --second-text: #9da9c6;
+    --link: #8ab0ff;
+    --line: #26304a;
+  }
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html {
+  -webkit-text-size-adjust: 100%;
+  text-size-adjust: 100%;
+}
+
+body {
+  max-width: 42rem;
+  margin: 0 auto;
+  padding: 1rem;
+  background: var(--background);
+  color: var(--text);
+  font: 1.0625rem/1.55 -apple-system, BlinkMacSystemFont, system-ui, "Segoe UI", Roboto, sans-serif;
+  overflow-wrap: break-word;
+}
+
+header {
+  padding: 1rem 1.5rem 1.75rem;
+  border-radius: 1.875rem;
+  background: var(--header);
+  color: #ffffff;
+}
+
+nav {
+  display: flex;
+  gap: 1.25rem;
+  margin-bottom: 1.25rem;
+  font-size: 0.9375rem;
+  font-weight: 600;
+}
+
+nav a {
+  padding: 0.625rem 0;
+  color: var(--header-second);
+  text-decoration: none;
+}
+
+nav a:first-child {
+  margin-right: auto;
+}
+
+nav a:hover,
+nav a[aria-current] {
+  color: #ffffff;
+}
+
+nav a[aria-current] {
+  text-decoration: underline;
+  text-decoration-thickness: 2px;
+  text-underline-offset: 0.375rem;
+}
+
+h1,
+h2,
+h3 {
+  line-height: 1.2;
+  text-wrap: balance;
+}
+
+h1 {
+  margin: 0;
+  font-size: 2.125rem;
+  letter-spacing: -0.022em;
+}
+
+/* Keeps the name's second part on one line where it fits. */
+h1 span {
+  display: inline-block;
+}
+
+header p {
+  margin: 0.5rem 0 0;
+  color: var(--header-second);
+}
+
+.home header {
+  padding-top: 1.75rem;
+}
+
+main {
+  margin-top: 0.625rem;
+  padding: 1.5rem;
+  border-radius: 1.75rem;
+  background: var(--card);
+}
+
+main > :first-child {
+  margin-top: 0;
+}
+
+main > :last-child {
+  margin-bottom: 0;
+}
+
+h2 {
+  margin: 2rem 0 0.5rem;
+  font-size: 1.25rem;
+  letter-spacing: -0.012em;
+}
+
+h3 {
+  margin: 1.5rem 0 0.25rem;
+  font-size: 1.0625rem;
+  letter-spacing: -0.014em;
+}
+
+p {
+  margin: 0 0 1rem;
+}
+
+h3 + p {
+  margin-bottom: 0;
+}
+
+a {
+  color: var(--link);
+  text-underline-offset: 0.15em;
+}
+
+:focus-visible {
+  outline: 3px solid var(--link);
+  outline-offset: 3px;
+  border-radius: 0.25rem;
+}
+
+header :focus-visible {
+  outline-color: #ffffff;
+}
+
+.updated {
+  color: var(--second-text);
+}
+
+.links {
+  padding-block: 0.25rem;
+}
+
+.links ul {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.links li + li {
+  border-top: 1px solid var(--line);
+}
+
+.links a {
+  display: block;
+  padding: 1rem 0;
+  font-weight: 600;
+}
