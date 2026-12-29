@@ -91,6 +91,11 @@ h1 {
   letter-spacing: -0.022em;
 }
 
+/* Keeps the name's second part on one line where it fits. */
+h1 span {
+  display: inline-block;
+}
+
 header p {
   margin: 0.5rem 0 0;
   color: var(--header-second);
